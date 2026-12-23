@@ -628,13 +628,10 @@ footer{position:relative;background:radial-gradient(60% 90% at 85% 0%, #13232D 0
 /* ---------- Movimento reduzido ---------- */
 @media (prefers-reduced-motion:reduce){
   html{scroll-behavior:auto}
-  *,*::before,*::after{animation:none!important;transition:none!important}
-  .h-line>span{transform:none!important}
-  .rv,.clip-rv{opacity:1!important;transform:none!important;clip-path:none!important}
-  .ring{animation:none!important}
-  .kinetic-track{transform:none!important}
-  .hero-wave .hw,.divider svg{transform:none!important}
+  .rv,.clip-rv{opacity:1!important;transform:none!important;clip-path:none!important;transition:none!important}
+  .h-line>span{transform:none!important;transition:none!important}
   .j-path .live{display:none}
+  .btn,.nav-cta,.input,.faq-q,.chip,.use-case,.f-card,.inv,.nt,.bar,.pi,.flow-path,.ring{transition:none!important}
 }
 </style>
 </head>
